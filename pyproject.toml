@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wlanprofileaudit"
+version = "1.0.0"
+description = "The access point can be perfect and the users still hand their passwords to an impostor — if their profiles accept any RADIUS certificate. Check the profiles you deploy."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "wifi", "802.1x", "eap", "wlan-profile", "mdm"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/WLANProfileAudit"
+Issues = "https://github.com/BegdeBekir/WLANProfileAudit/issues"
+
+[project.scripts]
+wlanprofileaudit = "wlanprofileaudit.cli:main"
+
+[tool.setuptools]
+packages = ["wlanprofileaudit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
