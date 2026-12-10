@@ -4,6 +4,10 @@
 
 **The access point can be perfect and the users still hand their passwords to an impostor — if their profiles accept any RADIUS certificate. Check the profiles you deploy.**
 
+![WLANProfileAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 An evil-twin access point does not attack the network: it attacks the clients whose profiles trust it. WLANProfileAudit
 reads the Wi-Fi profiles that clients carry — exported from a laptop, taken from the MDM or the GPO — and reports what
 makes a client join a look-alike network or give away its credentials:

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1169" height="618" viewBox="0 0 1169 618" role="img" aria-label="wlanprofileaudit — sample profiles (Windows, NetworkManager, wpa_supplicant, MDM)">
+<rect width="1169" height="618" rx="10" fill="#0d1117"/>
+<rect width="1169" height="30" rx="10" fill="#161b22"/><rect y="20" width="1169" height="10" fill="#161b22"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="584" y="19" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">wlanprofileaudit — sample profiles (Windows, NetworkManager, wpa_supplicant, MDM)</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve" style="white-space:pre">
+<text x="20" y="62"><tspan fill="#3fb950" font-weight="bold">$ </tspan><tspan fill="#e6edf3">wlanprofileaudit profiles/</tspan></text>
+<text x="20" y="89"><tspan fill="#79c0ff" font-weight="bold">SOURCE                 SSID    SECURITY       AUTO  HIDDEN  EAP            SERVER VALIDATION                                             ISSUES</tspan></text>
+<text x="20" y="107"><tspan fill="#484f58">---------------------  ------  -------------  ----  ------  -------------  ------------------------------------------------------------  ------</tspan></text>
+<text x="20" y="125"><tspan fill="#c9d1d9">Corp.xml               Corp    802.1x         yes           PEAP/MSCHAPv2  none — no CA pinned: Windows asks the user to accept an unk…  1</tspan></text>
+<text x="20" y="143"><tspan fill="#c9d1d9">Office.xml             Home    wpa2-psk       yes                                                                                        0</tspan></text>
+<text x="20" y="161"><tspan fill="#c9d1d9">corp-eap.nmconnection  Corp    802.1x         yes   yes     PEAP           OFF                                                           3</tspan></text>
+<text x="20" y="179"><tspan fill="#c9d1d9">mdm.mobileconfig       Corp    802.1x         yes           PEAP/LEAP      OFF                                                           3</tspan></text>
+<text x="20" y="197"><tspan fill="#c9d1d9">mdm.mobileconfig       Guest   open           yes   yes                                                                                  2</tspan></text>
+<text x="20" y="215"><tspan fill="#c9d1d9">wpa_supplicant.conf    Corp    802.1x         yes           PEAP           CA + radius.corp.example                                      0</tspan></text>
+<text x="20" y="233"><tspan fill="#c9d1d9">wpa_supplicant.conf    Cafe    open           yes                                                                                        1</tspan></text>
+<text x="20" y="251"><tspan fill="#c9d1d9">wpa_supplicant.conf    Old     wep            yes                                                                                        2</tspan></text>
+<text x="20" y="269"><tspan fill="#c9d1d9">wpa_supplicant.conf    Legacy  wpa2-psk/TKIP  yes   yes                                                                                  3</tspan></text>
+<text x="20" y="305"><tspan fill="#79c0ff" font-weight="bold">SEVERITY  TARGET                 FINDING</tspan></text>
+<text x="20" y="323"><tspan fill="#484f58">--------  ---------------------  --------------------------------------------------------------------------------</tspan></text>
+<text x="20" y="341"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      Corp.xml               Corp (Corp.xml): 802.1X profile does not validate the RADIUS server</tspan></text>
+<text x="20" y="359"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      corp-eap.nmconnection  Corp (corp-eap.nmconnection): 802.1X profile does not validate the RADIUS server</tspan></text>
+<text x="20" y="377"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      mdm.mobileconfig       Corp (mdm.mobileconfig): 802.1X profile does not validate the RADIUS server</tspan></text>
+<text x="20" y="395"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      mdm.mobileconfig       Corp (mdm.mobileconfig): weak EAP method LEAP</tspan></text>
+<text x="20" y="413"><tspan fill="#ff9f43" font-weight="bold">HIGH</tspan><tspan fill="#c9d1d9">      wpa_supplicant.conf    Old (wpa_supplicant.conf): WEP</tspan></text>
+<text x="20" y="431"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    corp-eap.nmconnection  Corp (corp-eap.nmconnection): EAP password stored in the profile</tspan></text>
+<text x="20" y="449"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    mdm.mobileconfig       Corp (mdm.mobileconfig): EAP password stored in the profile</tspan></text>
+<text x="20" y="467"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    mdm.mobileconfig       Guest (mdm.mobileconfig): open network joined automatically</tspan></text>
+<text x="20" y="485"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    wpa_supplicant.conf    Cafe (wpa_supplicant.conf): open network joined automatically</tspan></text>
+<text x="20" y="503"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    wpa_supplicant.conf    Old (wpa_supplicant.conf): network key stored in clear text</tspan></text>
+<text x="20" y="521"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    wpa_supplicant.conf    Legacy (wpa_supplicant.conf): TKIP only</tspan></text>
+<text x="20" y="539"><tspan fill="#f5d547" font-weight="bold">MEDIUM</tspan><tspan fill="#c9d1d9">    wpa_supplicant.conf    Legacy (wpa_supplicant.conf): network key stored in clear text</tspan></text>
+<text x="20" y="557"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       corp-eap.nmconnection  Corp (corp-eap.nmconnection): hidden network</tspan></text>
+<text x="20" y="575"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       mdm.mobileconfig       Guest (mdm.mobileconfig): hidden network</tspan></text>
+<text x="20" y="593"><tspan fill="#5dade2" font-weight="bold">LOW</tspan><tspan fill="#c9d1d9">       wpa_supplicant.conf    Legacy (wpa_supplicant.conf): hidden network</tspan></text>
+</g>
+</svg>
